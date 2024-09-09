@@ -39,21 +39,16 @@ In Grasshopper, I expected to see the images of human(students), the angle of hu
 
 I tried to insert a "image sampler"panel on the section of "student", but it showed that the "tif" format could't been inserted into the panel. And then, I tried to add an "create material" panel to transfer the format of document so that the student image can be added into the panel, but it didn't work neither. I felt so disappointed, and the screenshot of this process is as follows:
 
+
 <img width="361" alt="嵌入人像image file失败_Grasshopper" src="https://github.com/user-attachments/assets/518a30cd-1bb2-453f-9d3c-4cb63a8e1d4f">
 
 <img width="378" alt="嵌入人像失败只调出 create material_Grasshopper" src="https://github.com/user-attachments/assets/462fb3b7-f75a-4578-a61a-dcd2d9822e28">
 
 
+Need help for this section.
 
 
 
 
 
 
-
-
-
-
-
-
-Then, I used the Remote Panel of Grasshopper, observing the changes of modeling as I revised the elements and parameters. Then, I tried 
