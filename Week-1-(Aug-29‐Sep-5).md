@@ -1,6 +1,6 @@
-Welcome to the tdf-fa24-SelenaChi wiki!
 
-***# Week 1 Report***
+
+# Week 1 Report
 
 This week is my first week of MDes, and I did lots of design trials during this week:
 
