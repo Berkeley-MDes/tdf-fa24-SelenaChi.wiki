@@ -1,4 +1,4 @@
-# Week 5 Report Sep 19-Sep 26
+# Week 5 Report (Sep 19-Sep 26)
 
 This week I finished the report of my project 1, and enter the next chapter of the project 2.
 
