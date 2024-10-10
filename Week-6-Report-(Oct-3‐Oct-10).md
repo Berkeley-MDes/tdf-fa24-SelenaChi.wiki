@@ -1,4 +1,4 @@
-# Photon 2 Exploration 
+# Photon 2 Exploration and Design Inspirations Archive
 
 ## Section 1
 
